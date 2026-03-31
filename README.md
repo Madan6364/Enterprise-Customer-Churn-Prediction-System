@@ -225,13 +225,6 @@ This project demonstrates strong practical knowledge in:
 
 ---
 
-#### Future Improvements
-
-* Add advanced feature engineering
-* Add multiple ML models (XGBoost, LightGBM)
-* Add model performance comparison
-* Deploy using Docker
-* Add real-time customer data pipeline
 
 ---
 
